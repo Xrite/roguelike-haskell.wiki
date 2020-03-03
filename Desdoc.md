@@ -73,7 +73,7 @@
 
 [Диаграмма состояний](https://drive.google.com/file/d/1-5Yu9x3dhiKSiTV_iCWrd05U79dXYerZ/view?usp=sharing)
 
-[Диаграмма последовательностей](https://drive.google.com/open?id=1tmslg1si0Gsn_qdaSi62vueMdPzBtt_7/view?usp=sharing)
+[Диаграмма последовательностей](https://drive.google.com/file/d/1tmslg1si0Gsn_qdaSi62vueMdPzBtt_7/view?usp=sharing)
 
 ## Прототип дезигна
 
