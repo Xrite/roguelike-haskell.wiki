@@ -72,3 +72,7 @@
 ## Взаимодействия и состояния
 
 [Диаграмма состояний](https://drive.google.com/file/d/1-5Yu9x3dhiKSiTV_iCWrd05U79dXYerZ/view?usp=sharing)
+
+## Прототип дезигна
+
+[[images/design_draft.jpeg]]
