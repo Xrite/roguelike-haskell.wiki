@@ -70,3 +70,5 @@ https://drive.google.com/file/d/1gk_1bZfV74GdlVN4rl72-JWpmAm6KjSZ/view?usp=shari
 ## Логическая структура
 
 ## Взаимодействия и состояния
+
+[Диаграмма состояний](https://drive.google.com/file/d/1-5Yu9x3dhiKSiTV_iCWrd05U79dXYerZ/view?usp=sharing)
