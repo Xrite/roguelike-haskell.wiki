@@ -68,7 +68,7 @@
 [Тык](https://drive.google.com/file/d/1gk_1bZfV74GdlVN4rl72-JWpmAm6KjSZ/view?usp=sharing)
 
 ## Логическая структура
-
+[Тык](https://drive.google.com/file/d/1Ehy-VKgV0OK_K2Nar63ZN2E66ONGeFtd/view?usp=sharing)
 ## Взаимодействия и состояния
 
 [Диаграмма состояний](https://drive.google.com/file/d/1-5Yu9x3dhiKSiTV_iCWrd05U79dXYerZ/view?usp=sharing)
