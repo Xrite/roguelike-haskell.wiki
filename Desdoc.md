@@ -71,6 +71,10 @@
 
 Переведено в UML согласно [Metamodel and UML Profile for Functional Programming Languages](http://www.ia.pw.edu.pl/~mszlenk/pdf/Metamodel-UML-Profile-FPL.pdf).
 
+[[images/logic_structure.png]]
+
+В картинке наверняка не последняя версия, см. ссылку.
+
 [Тык](https://drive.google.com/file/d/1Ehy-VKgV0OK_K2Nar63ZN2E66ONGeFtd/view?usp=sharing)
 
 В языке с неизменяемыми переменными каждый вызов рандома создает новую копию генератора случайных чисел. Следить за ними
