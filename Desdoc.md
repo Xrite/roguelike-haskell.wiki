@@ -63,7 +63,3 @@
 [Диаграмма состояний](https://drive.google.com/file/d/1-5Yu9x3dhiKSiTV_iCWrd05U79dXYerZ/view?usp=sharing)
 
 [Диаграмма последовательностей](https://drive.google.com/file/d/1SN8aCtbu5tldavt36-gkFdbrXSfv2l-Z/view?usp=sharing)
-
-## Прототип дезигна
-
-[[images/design_draft.jpeg]]
