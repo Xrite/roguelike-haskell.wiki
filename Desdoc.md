@@ -58,8 +58,7 @@
 
 ## Логическая структура
 
-[[images/logic_structure_task_1.png]]
-[Ссылка на диаграмму классов](https://drive.google.com/file/d/1fw2mp4cid7Q33lOoBepkueZ39WGAjV3m/view?usp=sharing)
+[[Ссылка на диаграмму и описание|Logic structure desdoc]]
 
 ## Взаимодействия и состояния
 
